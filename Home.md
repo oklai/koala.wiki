@@ -2,7 +2,7 @@ Here is the wiki of Koala. [中文Wiki &gt;&gt;](https://github.com/oklai/koala/
 ### Docs
 * [Getting Started with Koala](https://github.com/oklai/koala/wiki#getting-started-with-koala)
 * [Installation Guide](https://github.com/oklai/koala/wiki#installation-guide)
-* [Install ruby and set ruby PATH system variable on windows](https://github.com/oklai/koala/wiki#install-ruby-and-set-ruby-path-system-variable-on-windows)
+* [Install ruby and set ruby PATH system variable on windows](https://github.com/oklai/koala/wiki#set-ruby-path-system-variable-on-windows)
 * [Add project](https://github.com/oklai/koala/wiki#add-project)
 * [Change output path](https://github.com/oklai/koala/wiki#change-output-path)
 * [Batch file operations: set output path, compile, remove](https://github.com/oklai/koala/wiki#batch-file-operations-set-output-path-compile-remove) 
