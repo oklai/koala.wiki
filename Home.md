@@ -28,7 +28,7 @@ The Sass compiled function need system has been installed ruby. If you’re usin
 #### Set ruby PATH system variable on windows
 
 On Windows you need to set your system PATH variable (My Computer -> Properties -> Advanced -> Environment Variables -> System variables)  
-If installed ruby in `c:\ruby\bin`, append the PATH Variable value: `c:\ruby\bin;`  
+If installed ruby in `c:\ruby`, append the PATH Variable value: `c:\ruby\bin;`  
 See the docs here: [http://www.tutorialspoint.com/ruby/ruby_installation_windows.htm](http://www.tutorialspoint.com/ruby/ruby_installation_windows.htm).
 
 ### Add project
