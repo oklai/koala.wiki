@@ -1,14 +1,14 @@
 Here is the wiki of Koala. [中文Wiki &gt;&gt;](https://github.com/oklai/koala/wiki/%E4%B8%AD%E6%96%87wiki%E9%A6%96%E9%A1%B5)
-### Documentation 
-* Getting Started with Koala.
-* Installation Guide.
-* Install ruby and set ruby PATH system variable on windows
-* Add project.
-* Change output path
-* Batch file operations: set output path, compile, remove 
-* Set the default compiler options
+### Docs
+* [Getting Started with Koala](#getting-started-with-koala)
+* [Installation Guide](#installation-guide)
+* [Install ruby and set ruby PATH system variable on windows](#install-ruby-and-set-ruby-path-system-variable-on-windows)
+* [Add project](#add-project)
+* [Change output path](#change-output-path)
+* [Batch file operations: set output path, compile, remove](#batch-file-operations-set-output-path-compile-remove) 
+* [Set the default compiler options](#set-the-default-compiler-options)
 * [[Using-project-settings]]
-* Use custom compiler versions
+* [Use custom compiler versions](#use-custom-compiler-versions)
 
 ### Getting Started with Koala
 
