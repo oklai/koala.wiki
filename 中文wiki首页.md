@@ -1,13 +1,13 @@
 ### 帮助文档
-* 开始使用Koala
-* 安装指南
-* Ruby安装及如何把ruby添加到系统环境变量
-* 如何添加项目
-* 更改编译输出路径
-* 文件批量操作功能
-* 设置默认编译选项
+* [开始使用Koala](https://github.com/oklai/koala/wiki/%E4%B8%AD%E6%96%87wiki%E9%A6%96%E9%A1%B5#koala)
+* [安装指南](https://github.com/oklai/koala/wiki/%E4%B8%AD%E6%96%87wiki%E9%A6%96%E9%A1%B5#-1)
+* [Ruby安装及如何把ruby添加到系统环境变量](https://github.com/oklai/koala/wiki/%E4%B8%AD%E6%96%87wiki%E9%A6%96%E9%A1%B5#rubyruby)
+* [如何添加项目](https://github.com/oklai/koala/wiki/%E4%B8%AD%E6%96%87wiki%E9%A6%96%E9%A1%B5#-2)
+* [更改编译输出路径](https://github.com/oklai/koala/wiki/%E4%B8%AD%E6%96%87wiki%E9%A6%96%E9%A1%B5#-3)
+* [文件批量操作功能](https://github.com/oklai/koala/wiki/%E4%B8%AD%E6%96%87wiki%E9%A6%96%E9%A1%B5#-4)
+* [设置默认编译选项](https://github.com/oklai/koala/wiki/%E4%B8%AD%E6%96%87wiki%E9%A6%96%E9%A1%B5#-5)
 * [项目配置功能](https://github.com/oklai/koala/wiki/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E9%A1%B9%E7%9B%AE%E9%85%8D%E7%BD%AE%E5%8A%9F%E8%83%BD%EF%BC%9F)
-* 使用自定义版本的编译组件
+* [使用自定义版本的编译组件](https://github.com/oklai/koala/wiki/%E4%B8%AD%E6%96%87wiki%E9%A6%96%E9%A1%B5#-6)
 
 ### 开始使用Koala
 
@@ -25,7 +25,7 @@ Koala是一个开源的预处理语言图形编译工具，目前已支持Less�
 
 在官网下你的系统版本的安装包，Koala内置编译组件，安装后可直接使用。  
 使用Sass同学，你需要在系统中安装好ruby。  
-在Windows中安装Ruby请参照[\[Ruby安装及如何把ruby添加到系统环境变量\]]()；  
+在Windows中安装Ruby请参照"[Ruby安装及如何把ruby添加到系统环境变量](https://github.com/oklai/koala/wiki/%E4%B8%AD%E6%96%87wiki%E9%A6%96%E9%A1%B5#rubyruby)"；  
 Linux用户可通过命令行方式安装或使用软件包管理器安装；  
 如果你Mac用户，可直接跳过，mac系统中默认包含了ruby。
 
@@ -41,7 +41,7 @@ Linux用户可通过命令行方式安装或使用软件包管理器安装；
 ### 更改编译输出路径
 
 文件默认的输出路径为文件所在目录，右键文件或者点击输出路径旁边的编辑图标都可修改输出目录。  
-你也可在项目配置文件中指定输出目录，请参照[\[项目配置功能\]]()。
+你也可在项目配置文件中指定输出目录，请参照"[项目配置功能](https://github.com/oklai/koala/wiki/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E9%A1%B9%E7%9B%AE%E9%85%8D%E7%BD%AE%E5%8A%9F%E8%83%BD%EF%BC%9F)"。
 
 ### 文件批量操作功能
 
@@ -50,8 +50,7 @@ Linux用户可通过命令行方式安装或使用软件包管理器安装；
 ### 设置默认编译选项
 
 默认下文件添加后没有选中任何编译选项，如果你想添加文件时自动选中你需要的选项，可进入"设置"页面，找到你使用的语言的目录，勾选你需要的选项。  
-你也可在项目配置文件中设置，请参照[\[项目配置功能\]]()。
+你也可在项目配置文件中设置，请参照"[项目配置功能](https://github.com/oklai/koala/wiki/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E9%A1%B9%E7%9B%AE%E9%85%8D%E7%BD%AE%E5%8A%9F%E8%83%BD%EF%BC%9F)"。
 
 ### 如何使用自定义版本的编译器。
 有时候你希望能使用最新版本的编译器而Koala内置的又没有更新到最新，或者你希望让Koala使用你本地的编译器。你可以打开"设置"页面，在"一般设置"中的"使用系统组件"下勾选你使用的编译器。勾选后再在进行编译时，Koala将直接调用你本地的编译命令。当然这个功能的前提是你已经在系统中安装好编译组件并且可以直接在终端中执行。
-
