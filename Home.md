@@ -33,7 +33,7 @@ See the docs here: [http://www.tutorialspoint.com/ruby/ruby_installation_windows
 
 ### Add project
 
-Drag and drop a folder into the window to add project, or click the plus icon in the top right corner and select your project folder.
+Drag and drop a folder into the window to add project, or click the plus icon in the top left corner and select your project folder.
 
 ### Change output path
 
