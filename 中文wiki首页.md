@@ -30,6 +30,12 @@ Linux用户可通过命令行方式安装或使用软件包管理器安装；
 如果你Mac用户，可直接跳过，mac系统中默认包含了ruby。
 
 ### Ruby安装及如何把ruby添加到系统环境变量
+安装Ruby：  
+到这里下载Ruby [http://rubyinstaller.org/downloads/](http://rubyinstaller.org/downloads/)。  
+安装时注意需要勾选"Add Ruby executables to your Path"选项：  
+![安装步骤](http://ww4.sinaimg.cn/mw690/6fb2c1e4gw1e61alkcgwxj20e90b2tb6.jpg)  
+
+如果你已安装Ruby，但Koala还是提示没找到，请参照下面的设置。  
 假设ruby的安装目录为：`c:\ruby`；  
 在"计算机（我的电脑）" -> "属性" -> "高级系统设置(高级)" -> "环境变量" -> "系统变量"下找到PATH，编辑然后把`c:\ruby\bin;`加入到PATH。如果没有项 PATH，可以选择添加新变量，然后添加 PATH 作为名称，添加`c:\ruby\bin;`作为值。
 
@@ -53,4 +59,5 @@ Linux用户可通过命令行方式安装或使用软件包管理器安装；
 你也可在项目配置文件中设置，请参照"[项目配置功能](https://github.com/oklai/koala/wiki/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E9%A1%B9%E7%9B%AE%E9%85%8D%E7%BD%AE%E5%8A%9F%E8%83%BD%EF%BC%9F)"。
 
 ### 如何使用自定义版本的编译器。
-有时候你希望能使用最新版本的编译器而Koala内置的又没有更新到最新，或者你希望让Koala使用你本地的编译器。你可以打开"设置"页面，在"一般设置"中的"使用系统组件"下勾选你使用的编译器。勾选后再在进行编译时，Koala将直接调用你本地的编译命令。当然这个功能的前提是你已经在系统中安装好编译组件并且可以直接在终端中执行。
+有时候你希望能使用最新版本的编译器而Koala内置的又没有更新到最新，或者你希望让Koala使用你本地的编译器。你可以打开"设置"页面，在"一般设置"中的"使用系统组件"下勾选你使用的编译器。勾选后再在进行编译时，Koala将直接调用你本地的编译命令。当然这个功能的前提是你已经在系统中安装好编译组件并且可以直接在终端中执行。  
+![use-system-libs](http://ww3.sinaimg.cn/mw690/6fb2c1e4gw1e61ayz3kt0j20bl04m74b.jpg)
