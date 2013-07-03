@@ -1,14 +1,14 @@
 ### 32 bit operating system
 
-1. Download the installation package, installation
+* Download the installation package, installation
 
 $ sudo dpkg -i koala_**.deb
 
-2. There may not be installed ruby, but also to install ruby
+* There may not be installed ruby, but also to install ruby
 
 $ sudo apt-get install ruby
 
-3. The possible point at this time, the koala cannot start, solution
+* The possible point at this time, the koala cannot start, solution
 
 $ cd /lib/i386-linux-gnu
 
