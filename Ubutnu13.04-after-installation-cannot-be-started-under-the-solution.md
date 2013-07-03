@@ -1,6 +1,6 @@
 ### 32 bit operating system
 
-1. Download the installation package, installation
+* 1. Download the installation package, installation
 
 $ sudo dpkg -i koala_**.deb
 
