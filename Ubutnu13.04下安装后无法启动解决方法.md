@@ -16,7 +16,7 @@ Ubutnu13.04下安装后无法启动解决方法
 
 `$ sudo ln -s libudev.so.1 libudev.so.0`
 
-如果该目录下没有libudev0文件，可以先安装好libudev0：
+如果该目录下没有libudev文件，可以先安装好libudev，在执行`ln`命令：
 
 * [libudev0 for 32bit](https://launchpad.net/ubuntu/+source/udev/175-0ubuntu19/+build/4325790/+files/libudev0_175-0ubuntu19_i386.deb)
 * [libudev0 for 64bit](https://launchpad.net/ubuntu/+source/udev/175-0ubuntu19/+build/4325788/+files/libudev0_175-0ubuntu19_amd64.deb)
