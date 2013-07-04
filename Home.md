@@ -9,7 +9,7 @@ Here is the wiki of Koala. [中文Wiki &gt;&gt;](https://github.com/oklai/koala/
 * [Set the default compiler options](https://github.com/oklai/koala/wiki#set-the-default-compiler-options)
 * [[Using-project-settings]]
 * [Use custom compiler versions](https://github.com/oklai/koala/wiki#use-custom-compiler-versions)
-* [Ubutnu13.04 after installation cannot be started under the solution](https://github.com/oklai/koala/wiki/Ubutnu13.04-after-installation-cannot-be-started-under-the-solution)
+* [Unable to run the application in Ubuntu 13.04](https://github.com/oklai/koala/wiki/Unable-to-run-the-application-in-Ubuntu-13.04)
 
 ### Getting Started with Koala
 
