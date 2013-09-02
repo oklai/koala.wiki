@@ -11,6 +11,7 @@ Here is the wiki of Koala. [中文Wiki &gt;&gt;](https://github.com/oklai/koala/
 * [Use custom compiler versions](https://github.com/oklai/koala/wiki#use-custom-compiler-versions)
 * [Unable to run the application in Ubuntu 13.04](https://github.com/oklai/koala/wiki/Unable-to-run-the-application-in-Ubuntu-13.04)
 * [Unable to build Less Bootstrap in Koala 1.4](https://github.com/oklai/koala/wiki/Unable-to-build-Less-Bootstrap-in-Koala-1.4)
+* [JS CSS minify and combine](https://github.com/oklai/koala/wiki/JS-CSS-minify-and-combine)
 
 ### Getting Started with Koala
 
