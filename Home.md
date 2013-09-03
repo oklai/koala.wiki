@@ -17,3 +17,5 @@ Here is the wiki of Koala. [中文Wiki &gt;&gt;](https://github.com/oklai/koala/
 * [Unable to build Less Bootstrap in Koala 1.4](https://github.com/oklai/koala/wiki/Unable-to-build-Less-Bootstrap-in-Koala-1.4)
 
 ## For Developers
+* [How to create a compiler extension?](https://github.com/oklai/koala/wiki/How-to-create-a-compiler-extension%3F)
+* [How to create a language pack?](https://github.com/oklai/koala/wiki/How-to-create-a-language-pack%3F)
