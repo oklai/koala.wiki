@@ -1,5 +1,3 @@
-## How to create a language pack
-
 **Step 1:** Copy the [template files](https://github.com/oklai/koala/tree/master/src/app/templates/locales), translate views.json and context.json.
 
 **Step 2:** After complete the translation, create a zip file, copy the files into the zip file, rename the file extension from `.zip` to `.koala-locales`.
