@@ -36,7 +36,7 @@ Checked `Combine Import` will combine imported CSS files.
 ### Convert CSS images to base64
 Add this parameter behind the relative image url: `?base64`.
 
-**This feature only supports css currently**
+*(This feature only supports css currently.)*
 
 Source code:
 ```css
