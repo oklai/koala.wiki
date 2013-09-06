@@ -19,3 +19,4 @@ Here is the wiki of Koala. [中文Wiki &gt;&gt;](https://github.com/oklai/koala/
 ## For Developers
 * [How to create a compiler extension?](https://github.com/oklai/koala/wiki/How-to-create-a-compiler-extension%3F)
 * [How to create a language pack?](https://github.com/oklai/koala/wiki/How-to-create-a-language-pack%3F)
+* [List of compiler extensions](https://github.com/oklai/koala/wiki/List-of-compiler-extensions)
