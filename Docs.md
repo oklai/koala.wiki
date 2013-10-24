@@ -13,14 +13,7 @@ Koala is a open source gui compiler for preprocessing languages, currently suppo
 ### Installation Guide
 
 Download your system version of the installation package in official website, Koala built-in compiler components, can be directly use after installation.  
-The Sass compiled function need system has been installed ruby. If you’re using OS X, you’ll already have Ruby installed. Windows users can install Ruby via [the Windows installer](http://rubyinstaller.org/downloads/), and Linux users can install it via their package manager.  
-For windows user, you need to check on the option "Add Ruby executables to your Path".  
-![ruby-install](http://ww4.sinaimg.cn/mw690/6fb2c1e4gw1e61alkcgwxj20e90b2tb6.jpg)
-### Set ruby PATH system variable on windows
-
-On Windows you need to set your system PATH variable (My Computer -> Properties -> Advanced -> Environment Variables -> System variables)  
-If installed ruby in `c:\ruby`, append the PATH Variable value: `c:\ruby\bin;`  
-See the docs here: [http://www.tutorialspoint.com/ruby/ruby_installation_windows.htm](http://www.tutorialspoint.com/ruby/ruby_installation_windows.htm).
+The Sass compiled function need system has been installed ruby. If you’re using OS X, you’ll already have Ruby installed. And Koala has built-in Ruby on Windows version.
 
 ### Add project
 
@@ -43,4 +36,3 @@ You can also be set in the project configuration file, please refer to "[Using p
 
 ### Use custom compiler versions
 Sometimes you need to use a custom version of the compiler, you can set in the general settings. Just select the language you use under "Use System Libs". It requires that you have installed the compiler libs, and can be directly compile command such as "lessc", "sass" in the terminal.  
-![use-system-libs](http://ww1.sinaimg.cn/mw690/6fb2c1e4gw1e61apdihn9j20f904tt8s.jpg)
