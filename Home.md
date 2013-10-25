@@ -10,6 +10,7 @@ Here is the wiki of Koala. [中文Wiki &gt;&gt;](https://github.com/oklai/koala/
 * [Use custom compiler versions](https://github.com/oklai/koala/wiki/Docs#use-custom-compiler-versions)
 * [[Using-project-settings]]
 * [JS CSS minify and combine](https://github.com/oklai/koala/wiki/JS-CSS-minify-and-combine)
+* [[Add Source Maps option]]
 
 ### FAQ
 * [Unable to run the application in Ubuntu 13.04 or 13.10](https://github.com/oklai/koala/wiki/Unable-to-run-the-application-in-Ubuntu-13.04)
