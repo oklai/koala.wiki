@@ -3,17 +3,16 @@ Here is the wiki of Koala. [中文Wiki &gt;&gt;](https://github.com/oklai/koala/
 ### Docs
 * [Getting Started with Koala](https://github.com/oklai/koala/wiki/Docs#getting-started-with-koala)
 * [Installation Guide](https://github.com/oklai/koala/wiki/Docs#installation-guide)
-* [Install ruby and set ruby PATH system variable on windows](https://github.com/oklai/koala/wiki/Docs#set-ruby-path-system-variable-on-windows)
 * [Add project](https://github.com/oklai/koala/wiki/Docs#add-project)
 * [Change output path](https://github.com/oklai/koala/wiki/Docs#change-output-path)
 * [Batch file operations: set output path, compile, remove](https://github.com/oklai/koala/wiki/Docs#batch-file-operations-set-output-path-compile-remove) 
-* [Set the default compiler options](https://github.com/oklai/koala/wiki/Docs#set-the-default-compiler-options)
-* [[Using-project-settings]]
+* [Set the default compilation options](https://github.com/oklai/koala/wiki/Docs#set-the-default-compiler-options)
 * [Use custom compiler versions](https://github.com/oklai/koala/wiki/Docs#use-custom-compiler-versions)
+* [[Using-project-settings]]
 * [JS CSS minify and combine](https://github.com/oklai/koala/wiki/JS-CSS-minify-and-combine)
 
 ### FAQ
-* [Unable to run the application in Ubuntu 13.04](https://github.com/oklai/koala/wiki/Unable-to-run-the-application-in-Ubuntu-13.04)
+* [Unable to run the application in Ubuntu 13.04 or 13.10](https://github.com/oklai/koala/wiki/Unable-to-run-the-application-in-Ubuntu-13.04)
 * [Unable to build Less Bootstrap in Koala 1.4](https://github.com/oklai/koala/wiki/Unable-to-build-Less-Bootstrap-in-Koala-1.4)
 
 ## For Developers
