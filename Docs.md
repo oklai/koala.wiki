@@ -35,4 +35,6 @@ Open the settings window, find the language you use on the column, select the co
 You can also be set in the project configuration file, please refer to "[Using project settings](https://github.com/oklai/koala/wiki/Using-project-settings)".
 
 ### Use custom compiler versions
-Sometimes you need to use a custom version of the compiler, you can set in the general settings. Just select the language you use under "Use System Libs". It requires that you have installed the compiler libs, and can be directly compile command such as "lessc", "sass" in the terminal.  
+Sometimes you need to use a custom version of the compiler, you can set in Advanced Settings Of compiler.  
+Settings --> Sass/LESS --> Advanced Settings  
+If you have installed the compiler in your system, you can just select "Use the system compiler" option, If not, you need to fill in the full path to the executable file.
