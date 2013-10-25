@@ -14,7 +14,7 @@ Find the `customOptions` field and add "--source-map".
 
 3. Install Sass 3.3.0-rc or LESS 1.5.0  
 For install Sass: `gem install sass --pre`  
-For install LESS: `npm install less@1.5.0`  
+For install LESS: `npm install -g less@1.5.0`  
 
 4. Set Koala to using System compiler  
 Settings --> Sass/LESS --> Advanced Settings.
