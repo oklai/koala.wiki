@@ -18,5 +18,5 @@ Compiler template files: [https://github.com/oklai/koala/tree/master/src/app/tem
     * DustCompiler.js
     * LICENSE
     * package.js
-3. Rename zip to `dust.koala-compiler`.
-4. Drag-n-Drop `dust.koala-compiler` on Koala, and it should install it.
+3. Rename zip to `NAME.koala-compiler`.
+4. Drag-n-Drop `NAME.koala-compiler` on Koala, and it should install it.
