@@ -11,3 +11,12 @@ Compiler template files: [https://github.com/oklai/koala/tree/master/src/app/tem
 * [Compiler API](https://github.com/oklai/koala/wiki/Compiler-API)
 
 ### Install
+1. Create a zip file.
+2. Add, to the zip, all files:
+    * node_mudules
+    * dust.png
+    * DustCompiler.js
+    * LICENSE
+    * package.js
+3. Rename zip to `dust.koala-compiler`.
+4. Drag-n-Drop `dust.koala-compiler` on Koala, and it should install it.
