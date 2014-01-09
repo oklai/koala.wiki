@@ -15,6 +15,7 @@ Here is the wiki of Koala. [中文Wiki &gt;&gt;](https://github.com/oklai/koala/
 ### FAQ
 * [Unable to run the application in Ubuntu 13.04 or 13.10](https://github.com/oklai/koala/wiki/Unable-to-run-the-application-in-Ubuntu-13.04)
 * [Unable to build Less Bootstrap in Koala 1.4](https://github.com/oklai/koala/wiki/Unable-to-build-Less-Bootstrap-in-Koala-1.4)
+* [env: node: No such file or directory](https://github.com/oklai/koala/wiki/env:-node:-No-such-file-or-directory)
 
 ## For Developers
 * [How to create a compiler extension?](https://github.com/oklai/koala/wiki/How-to-create-a-compiler-extension%3F)
