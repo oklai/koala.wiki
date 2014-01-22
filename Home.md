@@ -13,7 +13,7 @@ Here is the wiki of Koala. [中文Wiki &gt;&gt;](https://github.com/oklai/koala/
 * [[Add Source Maps option]]
 
 ### FAQ
-* [Unable to run the application in Ubuntu 13.04 or 13.10](https://github.com/oklai/koala/wiki/Unable-to-run-the-application-in-Ubuntu-13.04)
+* [Unable to run Koala in Linux](https://github.com/oklai/koala/wiki/Unable-to-run-Koala-in-Linux)
 * [Unable to build Less Bootstrap in Koala 1.4](https://github.com/oklai/koala/wiki/Unable-to-build-Less-Bootstrap-in-Koala-1.4)
 * [env: node: No such file or directory](https://github.com/oklai/koala/wiki/env:-node:-No-such-file-or-directory)
 
