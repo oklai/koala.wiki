@@ -14,6 +14,7 @@ Here is the wiki of Koala. [中文Wiki &gt;&gt;](https://github.com/oklai/koala/
 
 ### FAQ
 * [Unable to run Koala in Linux](https://github.com/oklai/koala/wiki/Unable-to-run-Koala-in-Linux)
+* [Unable to run the application in fedora 20](https://github.com/oklai/koala/wiki/Unable-to-run-the-application-in-fedora-20)
 * [Unable to build Less Bootstrap in Koala 1.4](https://github.com/oklai/koala/wiki/Unable-to-build-Less-Bootstrap-in-Koala-1.4)
 * [env: node: No such file or directory](https://github.com/oklai/koala/wiki/env:-node:-No-such-file-or-directory)
 
