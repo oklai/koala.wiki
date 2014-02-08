@@ -11,6 +11,7 @@ Here is the wiki of Koala. [中文Wiki &gt;&gt;](https://github.com/oklai/koala/
 * [[Using-project-settings]]
 * [JS CSS minify and combine](https://github.com/oklai/koala/wiki/JS-CSS-minify-and-combine)
 * [[Add Source Maps option]]
+* [[Install other libraries or Ruby gems in Koala]]
 
 ### FAQ
 * [Unable to run Koala in Linux](https://github.com/oklai/koala/wiki/Unable-to-run-Koala-in-Linux)
