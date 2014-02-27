@@ -6,6 +6,8 @@ These files must contain at least in the compiler pack:
 
 Compiler template files: [https://github.com/oklai/koala/tree/master/src/app/templates/compiler](https://github.com/oklai/koala/tree/master/src/app/templates/compiler)
 
+[List of compiler extensions](https://github.com/oklai/koala/wiki/List-of-compiler-extensions)
+
 ### Reference
 * [Manifest format](https://github.com/oklai/koala/wiki/The-format-of-compiler-extension-package) - the format of package.json
 * [Compiler API](https://github.com/oklai/koala/wiki/Compiler-API)
