@@ -10,7 +10,7 @@ The [Using-project-settings](https://github.com/oklai/koala/wiki/Using-project-s
 Select a project, right-click on it and choose "Project Settings" --> "new settings" --> choose the language you use. Then koala will create a "koala-config.json" file under you project directory.
 
 2. Add source maps option  
-Find the `customOptions` field and add "--source-map".
+Find the `customOptions` field and add "--sourcemap".
 
 3. Install Sass 3.3.0-rc or LESS 1.5.0  
 For install Sass: `gem install sass --pre`  
