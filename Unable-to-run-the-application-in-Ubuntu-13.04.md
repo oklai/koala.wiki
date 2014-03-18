@@ -1,0 +1,1 @@
+Simply follow these directions: [http://askubuntu.com/a/288822](http://askubuntu.com/a/288822)
