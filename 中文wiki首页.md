@@ -5,8 +5,6 @@
 
 * [JS、CSS文件合并与文件压缩](https://github.com/oklai/koala/wiki/JS%5CCSS%E6%96%87%E4%BB%B6%E5%90%88%E5%B9%B6%E4%B8%8E%E6%96%87%E4%BB%B6%E5%8E%8B%E7%BC%A9)
 
-* [使用自定义版本的编译组件](https://github.com/oklai/koala/wiki/%E4%B8%AD%E6%96%87wiki%E9%A6%96%E9%A1%B5#-6)
-
 * [如何安装第三方ruby库，并在Koala中使用](https://github.com/oklai/koala/wiki/%E5%A6%82%E4%BD%95%E5%AE%89%E8%A3%85%E7%AC%AC%E4%B8%89%E6%96%B9ruby%E5%BA%93)
 
 * [如何添加Source Map选项](https://github.com/oklai/koala/wiki/%E5%A6%82%E4%BD%95%E6%B7%BB%E5%8A%A0Source-Map%E9%80%89%E9%A1%B9)
