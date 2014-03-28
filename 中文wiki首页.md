@@ -10,6 +10,7 @@
 * [如何添加Source Map选项](https://github.com/oklai/koala/wiki/%E5%A6%82%E4%BD%95%E6%B7%BB%E5%8A%A0Source-Map%E9%80%89%E9%A1%B9)
 
 ### 常见问题
+* [编译时出现乱码信息](https://github.com/oklai/koala/wiki/%E7%BC%96%E8%AF%91%E6%97%B6%E5%87%BA%E7%8E%B0%E4%B9%B1%E7%A0%81%E4%BF%A1%E6%81%AF)
 
 * [Ubutnu13.04下安装后无法启动解决方法](https://github.com/oklai/koala/wiki/Ubutnu13.04%E4%B8%8B%E5%AE%89%E8%A3%85%E5%90%8E%E6%97%A0%E6%B3%95%E5%90%AF%E5%8A%A8%E8%A7%A3%E5%86%B3%E6%96%B9%E6%B3%95)
 
