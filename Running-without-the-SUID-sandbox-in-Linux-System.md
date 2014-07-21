@@ -1,0 +1,6 @@
+### Problem
+![Running without the SUID sandbox](https://camo.githubusercontent.com/0821f575a9afc5861d2999a8ffccb3dc29c370e3/68747470733a2f2f662e636c6f75642e6769746875622e636f6d2f6173736574732f343231343830372f313037343038382f31313532363538612d313462332d313165332d396239362d3735653364313765663538332e6a7067)
+
+### Solutions
+Remove `~/.koala` folder and `~/.config/Koala` folder.  
+Then restart Koala.
