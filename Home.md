@@ -18,6 +18,7 @@ Here is the wiki of Koala. [中文Wiki &gt;&gt;](https://github.com/oklai/koala/
 * [Unable to run the application in fedora 20](https://github.com/oklai/koala/wiki/Unable-to-run-the-application-in-fedora-20)
 * [Unable to build Less Bootstrap in Koala 1.4](https://github.com/oklai/koala/wiki/Unable-to-build-Less-Bootstrap-in-Koala-1.4)
 * [env: node: No such file or directory](https://github.com/oklai/koala/wiki/env:-node:-No-such-file-or-directory)
+* [Running without the SUID sandbox in Linux system](https://github.com/oklai/koala/wiki/Running-without-the-SUID-sandbox-in-Linux-System)
 
 ## For Developers
 * [How to create a compiler extension?](https://github.com/oklai/koala/wiki/How-to-create-a-compiler-extension%3F)
