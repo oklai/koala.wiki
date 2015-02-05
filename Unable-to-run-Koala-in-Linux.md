@@ -1,8 +1,8 @@
 Solution:
 
-32bit: `$ cd /lib/i386-linux-gnu` or `$cd /usr/lib`
+32bit: `$ cd /lib/i386-linux-gnu/` or `$cd /usr/lib/`
 
-64bit: `$ cd /lib/x86_64-linux-gnu` or `$cd /usr/lib64`
+64bit: `$ cd /lib/x86_64-linux-gnu/` or `$cd /usr/lib64/`
 
 `$ sudo ln -s libudev.so.1 libudev.so.0`
 
