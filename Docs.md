@@ -1,6 +1,6 @@
 ### Getting Started with Koala
 
-Koala is a open source GUI compiler for pre-processing languages. It currently support Less, Sass, Compass, and CoffeeScript out of the box. It is cross-platform.  
+Koala is a open source GUI compiler for pre-processing languages. It currently supports Less, Sass, Compass, and CoffeeScript out of the box. It is cross-platform.  
 
 **Features**
 * **Multi-language Support:** There is support for Less, Sass, CoffeeScript and the Compass framework.
