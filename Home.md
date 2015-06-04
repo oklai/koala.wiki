@@ -21,6 +21,7 @@ Here is the wiki of Koala. [中文Wiki &gt;&gt;](https://github.com/oklai/koala/
 * [Running without the SUID sandbox in Linux system](https://github.com/oklai/koala/wiki/Running-without-the-SUID-sandbox-in-Linux-System)
 
 ## For Developers
+* [How to run Koala source code?](https://github.com/oklai/koala/wiki/How-to-run-Koala-source-code)
 * [How to create a compiler extension?](https://github.com/oklai/koala/wiki/How-to-create-a-compiler-extension%3F)
 * [How to create a language pack?](https://github.com/oklai/koala/wiki/How-to-create-a-language-pack%3F)
 * [List of compiler extensions](https://github.com/oklai/koala/wiki/List-of-compiler-extensions)
