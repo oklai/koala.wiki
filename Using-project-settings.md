@@ -45,5 +45,5 @@ It be equivalent to "--include-path" for Less and "--load-path PATH" for Sass.
 
 ### requireLibs
 *(Array)*  
-A array of ruby libraries, require them before running Sass.  
+An array of ruby libraries, require them before running Sass.  
 It be equivalent to "--require LIB" for Sass.
