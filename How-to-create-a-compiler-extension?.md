@@ -1,4 +1,4 @@
-These files must contain at least in the compiler pack:
+The compiler pack must contain at least :
 
 * package.json
 * MyCompilerName.js
