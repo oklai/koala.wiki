@@ -25,9 +25,9 @@ Fedora 20 下安装后无法启动解决方法
 >
 > 2. Move to the current directory, extract the tar package, as the command `tar -xf koala_2.0.1_amd64.tar.gz`, extract the > koala folder
 > 
-> 3. Transfer folder to common directory: eg `# mv koala/opt/koala .`
+> 3. Transfer folder to common directory: eg `# mv koala /opt/koala`.
 >
-> 4. Run koala: `$ cd /opt/koala ./koala`
+> 4. Run koala: `$ cd /opt/koala ; ./koala`
 >
 > 5. At this point, the point koala can not start, the solution
 >
