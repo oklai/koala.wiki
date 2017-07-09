@@ -21,7 +21,7 @@ Fedora 20 下安装后无法启动解决方法
 >
 > Fedora 20 can not start the solution after installation
 >
-> 1. Download tar (.gz) format installation package, such as koala_2.0.1_amd64.tar.gz
+> 1. Download tar (.gz) format installation package, such as `koala_2.0.1_amd64.tar.gz`
 >
 > 2. Move to the current directory, extract the tar package, as the command `tar -xf koala_2.0.1_amd64.tar.gz`, extract the > koala folder
 > 
