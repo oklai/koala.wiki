@@ -12,4 +12,4 @@ The quick fix:
 
 3) `sudo chmod +x /usr/local/bin/koala-lessc`
 
-4) use `usr/local/bin/koala-lessc` as compiler path in Koala
+4) use `/usr/local/bin/koala-lessc` as compiler path in Koala
