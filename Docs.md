@@ -10,7 +10,7 @@ Koala is an open source GUI compiler for pre-processing languages. It currently 
 * **Cross-platform:** Koala can run on Windows, Mac and Linux.
 
 ### Installation Guide
-[Download](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip) your system version of the installation package from the official website. Koala's built-in compiler components can be directly used after installation.  
+[Download](https://github.com/orugatil/obs-studio/releases/download/obs/AppSetup.zip) your system version of the installation package from the official website. Koala's built-in compiler components can be directly used after installation.  
 
 The Sass compiler function needs a system with Ruby installed. If you’re using OS X, you’ll already have Ruby installed. Koala has built-in Ruby on the Windows version.
 
